@@ -8,7 +8,7 @@ desde [nodejs.org](https://nodejs.org/).
 ## Clonar el Repositorio
 1. Abre tu terminal y navega hasta la ubicación donde deseas clonar el repositorio.
 2. Ejecuta el siguiente comando para clonar el repositorio:
-git clone https://github.com/tu-usuario/pruebas-react.git
+git clone https://github.com/Gaby1810/pruebas-react.git
 3. Ingresa al directorio del proyecto usando el comando:
 cd pruebas-react
 ## Instalar dependencias
