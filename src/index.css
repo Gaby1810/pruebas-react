@@ -1,0 +1,17 @@
+html, body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+body {
+  background-color: #bbe4e9;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* arriba centrado */
+  padding-top: 60px;
+}
+
+* {
+  font-family: 'Roboto', sans-serif;
+  box-sizing: border-box;
+}
